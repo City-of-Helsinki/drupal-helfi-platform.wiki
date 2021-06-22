@@ -27,7 +27,7 @@ Jos asennuksen aikana esiintyy jotain ongelmia tarkasta ensin kohta “Yleiset o
     
 2.  **Siirry kansioon** `HANKKEEN_NIMI` ja muokkaa `.env` tiedostoon `COMPOSE_PROJECT_NAME` ja `DRUPAL_HOSTNAME` oikeat arvot.  
     
-3.  **Käynnistä sivuston asennus.** Asennus käyttää Druid Tools [https://github.com/druidfi/tools](https://github.com/druidfi/tools) -komentoja, jotka koostuvat useista drush-komennoista. `make new` käynnistää projektin kontit, ajaa composer installin, asentaa Drupalin, laittaa päälle platformin tukimoduulit, päivittää Drupalin käännökset ja antaa lopulta kirjautumislinkin rakennetulle sivustolle. `make`\-komennoista lisää kohdassa X.  
+3.  **Käynnistä sivuston asennus.** Asennus käyttää Druid Tools [https://github.com/druidfi/tools](https://github.com/druidfi/tools) -komentoja, jotka koostuvat useista drush-komennoista. `make new` käynnistää projektin kontit, ajaa composer installin, asentaa Drupalin, laittaa päälle platformin tukimoduulit, päivittää Drupalin käännökset ja antaa lopulta kirjautumislinkin rakennetulle sivustolle. `make`\-komennoista lisää kohdassa ["Make komentojen käyttäminen projektissa"](https://github.com/City-of-Helsinki/drupal-helfi-platform/wiki/Hel.fi-platform-k%C3%A4ytt%C3%B6%C3%B6notto-hankkeissa#make-komentojen-k%C3%A4ytt%C3%A4minen-projektissa).  
       
     `make new`  
     
