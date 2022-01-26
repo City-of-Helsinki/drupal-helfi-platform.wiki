@@ -1,5 +1,5 @@
 ## Preparation
-You need openshift-cli to your local to use these instructions. 
+You need openshift-cli to your local to use these instructions.
 If you are a mac user you can install it from homebrew: `brew install openshift-cli`
 
 ## Logging in
