@@ -22,6 +22,6 @@ You must select project first, see [Projects](#projects)
 ## SQL dump
 Replace `pod-name` with a pod name from `oc get pods`. For example `drupal-xxx-something`.
 
-1. Run `oc rsh pod-name drush sql:dump --result-file=/tmp/dump.sql` to dump the database.
+1. Run `oc rsh pod-name drush sql:dump --structure-tables-key=common --result-file=/tmp/dump.sql` to dump the database.
 2. Run `oc rsync pod-name:/tmp/dump.sql .` to copy the dump to your local machine.
 3. Remove SQL dump: `oc rsh pod-name rm /tmp/dump.sql`.
